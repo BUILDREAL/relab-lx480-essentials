@@ -62,3 +62,4 @@ Adopt one habit from day one: put it on a send, never directly on the vocal. Set
 Relab Lx480 Essentials is a product of Relab Development. Lexicon and 480L are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:c0cc340fbc -->
+
